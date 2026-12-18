@@ -1,0 +1,140 @@
+.page {
+	max-inline-size: 44rem;
+	margin-inline: auto;
+	overflow: hidden;
+
+	border: var(--rule-1) solid var(--color-rule-strong);
+	border-radius: var(--radius-3);
+	box-shadow: var(--shadow-control);
+
+	background-color: var(--color-raised);
+}
+
+.page-header {
+	display: flex;
+	align-items: stretch;
+
+	border-block-end: var(--rule-1) solid light-dark(var(--color-ink), var(--color-neutral-7));
+}
+
+.mark {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: var(--space-7) var(--space-8) var(--space-6);
+
+	font-family: "IBM Plex Serif", serif;
+	font-size: 3.5rem;
+	font-weight: 700;
+	line-height: 1;
+	text-decoration: none;
+
+	background-color: var(--color-ink);
+	color: var(--color-raised);
+
+	&.mark--small {
+		padding: var(--space-5) var(--space-6) var(--space-4);
+
+		font-size: var(--type-6);
+	}
+}
+
+.page-title {
+	display: flex;
+	align-items: center;
+	padding-inline: var(--space-7);
+
+	font-size: var(--type-5);
+}
+
+.page-body {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-9);
+	padding: var(--space-9) var(--space-8);
+
+	& p {
+		line-height: 1.55;
+	}
+
+	&.page-body--prose {
+		display: block;
+
+		& > h2:not(:first-child) {
+			margin-block-start: var(--space-9);
+		}
+	}
+
+	&.page-body--examples {
+		gap: var(--space-7);
+		padding: var(--space-8);
+
+		background-color: var(--color-canvas);
+	}
+}
+
+.page-lede p {
+	font-size: var(--type-6);
+	line-height: 1.45;
+}
+
+.page-summary {
+	font-size: var(--type-5);
+}
+
+:is(.page-section, .page-body--prose) {
+	& h2 {
+		margin-block-end: var(--space-6);
+
+		font-size: var(--type-5);
+		font-weight: var(--weight-3);
+	}
+
+	& > :is(p, ul) {
+		max-inline-size: 42rem;
+	}
+
+	& > * + :is(p, nav) {
+		margin-block-start: var(--space-6);
+	}
+
+	& > ul {
+		padding-inline-start: var(--space-7);
+
+		list-style: disc;
+
+		& li {
+			padding-block: var(--space-2);
+
+			line-height: 1.4;
+		}
+
+		& li::marker {
+			color: var(--color-muted);
+		}
+	}
+}
+
+.page-section--ruled > ul {
+	padding-inline-start: 0;
+
+	list-style: none;
+
+	& li {
+		padding-block: var(--space-5);
+
+		border-block-start: var(--rule-1) solid var(--color-rule);
+
+		line-height: 1.55;
+	}
+}
+
+.link-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+	gap: var(--space-4);
+
+	& .button {
+		justify-content: start;
+	}
+}

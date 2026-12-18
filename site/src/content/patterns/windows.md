@@ -4,44 +4,13 @@ summary = "Windows and panels divide a page into regions."
 order = 1
 +++
 
-<style>
-	.sheet-section {
-		display: flex;
-		flex-direction: column;
-		gap: var(--space-4);
-	}
-
-	.sheet-heading {
-		font-size: var(--type-5);
-	}
-
-	.sheet-examples {
-		display: flex;
-		flex-direction: column;
-		block-size: 30rem;
-		margin-block-start: var(--space-3);
-		overflow: hidden;
-
-		border: var(--rule-1) solid var(--color-rule);
-
-		& > .window {
-			block-size: 100%;
-		}
-	}
-
-	.sheet-examples--phone {
-		inline-size: 24rem;
-		block-size: 40rem;
-	}
-</style>
-
 <svg width="0" height="0" style="position: absolute" aria-hidden="true">
 	<symbol id="back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6" /></symbol>
 	<symbol id="refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /></symbol>
 </svg>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Window</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Window</h2>
+	<div class="example-preview example-preview--window">
 		<div class="window">
 			<nav class="navigation-tabs">
 				<a class="navigation-tabs-mark" href="#unread"><svg viewBox="0 0 20 20" role="img"><title>Unread</title><rect width="20" height="20" fill="var(--color-ink)" /><rect x="5" y="5" width="6" height="10" fill="var(--color-raised)" /></svg></a>
@@ -57,9 +26,9 @@ order = 1
 		</div>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Column</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Column</h2>
+	<div class="example-preview example-preview--window">
 		<div class="window window--column">
 			<nav class="navigation-tabs">
 				<a class="navigation-tabs-mark" href="#unread"><svg viewBox="0 0 20 20" role="img"><title>Unread</title><rect width="20" height="20" fill="var(--color-ink)" /><rect x="5" y="5" width="6" height="10" fill="var(--color-raised)" /></svg></a>
@@ -75,9 +44,9 @@ order = 1
 		</div>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Two panels</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Two panels</h2>
+	<div class="example-preview example-preview--window">
 		<div class="window">
 			<nav class="navigation-tabs">
 				<a class="navigation-tabs-mark" href="#unread"><svg viewBox="0 0 20 20" role="img"><title>Unread</title><rect width="20" height="20" fill="var(--color-ink)" /><rect x="5" y="5" width="6" height="10" fill="var(--color-raised)" /></svg></a>
@@ -97,9 +66,9 @@ order = 1
 		</div>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Three panels</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Three panels</h2>
+	<div class="example-preview example-preview--window">
 		<div class="window">
 			<nav class="navigation-tabs">
 				<a class="navigation-tabs-mark" href="#unread"><svg viewBox="0 0 20 20" role="img"><title>Unread</title><rect width="20" height="20" fill="var(--color-ink)" /><rect x="5" y="5" width="6" height="10" fill="var(--color-raised)" /></svg></a>
@@ -123,9 +92,9 @@ order = 1
 		</div>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Panel at the end</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Panel at the end</h2>
+	<div class="example-preview example-preview--window">
 		<div class="window">
 			<nav class="navigation-tabs">
 				<a class="navigation-tabs-mark" href="#unread"><svg viewBox="0 0 20 20" role="img"><title>Unread</title><rect width="20" height="20" fill="var(--color-ink)" /><rect x="5" y="5" width="6" height="10" fill="var(--color-raised)" /></svg></a>
@@ -145,9 +114,9 @@ order = 1
 		</div>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Phone</h2>
-	<div class="sheet-examples sheet-examples--phone">
+<section class="example">
+	<h2 class="example-title">Phone</h2>
+	<div class="example-preview example-preview--window example-preview--phone">
 		<div class="window">
 			<div class="window-panels">
 				<main class="panel">

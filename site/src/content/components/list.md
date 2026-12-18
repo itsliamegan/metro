@@ -4,36 +4,12 @@ summary = "Lists display rows of items that have irregular data or are fairly se
 order = 7
 +++
 
-<style>
-	.sheet-section {
-		display: flex;
-		flex-direction: column;
-		gap: var(--space-4);
-	}
-
-	.sheet-heading {
-		font-size: var(--type-5);
-	}
-
-	.sheet-examples {
-		display: flex;
-		flex-direction: column;
-		gap: var(--space-4);
-		margin-block-start: var(--space-3);
-		padding: var(--space-7);
-
-		border: var(--rule-1) solid var(--color-rule);
-
-		background-color: var(--color-raised);
-	}
-</style>
-
 <svg width="0" height="0" style="position: absolute" aria-hidden="true">
 	<symbol id="overflow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1" /><circle cx="12" cy="12" r="1" /><circle cx="19" cy="12" r="1" /></symbol>
 </svg>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Default</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Default</h2>
+	<div class="example-preview example-preview--stack">
 		<section class="frame">
 			<header class="frame-header">
 				<h3 class="frame-title">Entries</h3>
@@ -68,9 +44,9 @@ order = 7
 		</section>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Selectable</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Selectable</h2>
+	<div class="example-preview example-preview--stack">
 		<section class="frame">
 			<header class="frame-header">
 				<h3 class="frame-title">Entries</h3>
@@ -96,9 +72,9 @@ order = 7
 		</section>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Detail</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Detail</h2>
+	<div class="example-preview example-preview--stack">
 		<section class="frame">
 			<header class="frame-header">
 				<h3 class="frame-title">Entries</h3>
@@ -136,9 +112,9 @@ order = 7
 		</section>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Groups</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Groups</h2>
+	<div class="example-preview example-preview--stack">
 		<section class="frame">
 			<header class="frame-header">
 				<h3 class="frame-title">Entries</h3>
@@ -197,9 +173,9 @@ order = 7
 		</section>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Collapsible groups</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Collapsible groups</h2>
+	<div class="example-preview example-preview--stack">
 		<section class="frame">
 			<details class="list-group" open>
 				<summary class="list-heading">This year</summary>

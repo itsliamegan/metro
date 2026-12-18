@@ -4,42 +4,9 @@ summary = "Forms are composed of fields and actions that change objects' state."
 order = 4
 +++
 
-<style>
-	.sheet-section {
-		display: flex;
-		flex-direction: column;
-		gap: var(--space-5);
-	}
-
-	.sheet-heading {
-		font-size: var(--type-5);
-	}
-
-	.sheet-examples {
-		display: flex;
-		flex-direction: column;
-		margin-block-start: var(--space-3);
-		overflow: hidden;
-
-		padding: var(--space-7);
-
-		border: var(--rule-1) solid var(--color-rule);
-
-		background-color: var(--color-canvas);
-
-		& > .frame {
-			max-inline-size: 40rem;
-		}
-	}
-
-	.sheet-examples--phone {
-		inline-size: 24rem;
-	}
-</style>
-
-<section class="sheet-section">
-	<h2 class="sheet-heading">Form</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Form</h2>
+	<div class="example-preview example-preview--stack example-preview--canvas">
 		<form class="frame">
 			<header class="frame-header"><h3 class="frame-title">Feed</h3></header>
 			<div>
@@ -54,9 +21,9 @@ order = 4
 		</form>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Error</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Error</h2>
+	<div class="example-preview example-preview--stack example-preview--canvas">
 		<form class="frame">
 			<header class="frame-header"><h3 class="frame-title">Feed</h3></header>
 			<div>
@@ -71,9 +38,9 @@ order = 4
 		</form>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Narrow form</h2>
-	<div class="sheet-examples sheet-examples--phone">
+<section class="example">
+	<h2 class="example-title">Narrow form</h2>
+	<div class="example-preview example-preview--stack example-preview--canvas example-preview--phone">
 		<form class="frame">
 			<header class="frame-header"><h3 class="frame-title">Feed</h3></header>
 			<div>
@@ -88,9 +55,9 @@ order = 4
 		</form>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Immediate actions</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Immediate actions</h2>
+	<div class="example-preview example-preview--stack example-preview--canvas">
 		<form class="frame">
 			<header class="frame-header"><h3 class="frame-title">Account</h3></header>
 			<div><div class="form-row"><span class="form-label">Signed in as</span><div class="form-body"><p>Alice B.</p></div></div></div>
@@ -104,9 +71,9 @@ order = 4
 		</form>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Editing a value</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Editing a value</h2>
+	<div class="example-preview example-preview--stack example-preview--canvas">
 		<form class="frame">
 			<header class="frame-header"><h3 class="frame-title">Reading</h3></header>
 			<div><div class="form-row form-row--stacked"><label class="form-label" for="edit-refresh">Refresh</label><div class="form-body"><select class="field" id="edit-refresh"><option>Every 15 minutes</option><option selected>Every hour</option><option>Every day</option></select></div></div></div>

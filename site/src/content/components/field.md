@@ -4,34 +4,9 @@ summary = "Fields accept user input."
 order = 3
 +++
 
-<style>
-	.sheet-section {
-		display: flex;
-		flex-direction: column;
-		gap: var(--space-4);
-	}
-
-	.sheet-heading {
-		font-size: var(--type-5);
-	}
-
-	.sheet-examples {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		gap: var(--space-4);
-		margin-block-start: var(--space-3);
-		padding: var(--space-7);
-
-		border: var(--rule-1) solid var(--color-rule);
-
-		background-color: var(--color-raised);
-	}
-</style>
-
-<section class="sheet-section">
-	<h2 class="sheet-heading">Default</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Default</h2>
+	<div class="example-preview">
 		<input class="field" type="search" aria-label="Search entries" placeholder="Search">
 		<input class="field" type="text" aria-label="Feed name" value="Stanford Encyclopedia of Philosophy">
 		<select class="field" aria-label="Sort">
@@ -42,9 +17,9 @@ order = 3
 		<textarea class="field" aria-label="Notes">Read alongside the Sartre entry.</textarea>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Small</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Small</h2>
+	<div class="example-preview">
 		<input class="field field--small" type="search" aria-label="Search entries" placeholder="Search">
 		<select class="field field--small" aria-label="Show">
 			<option>All entries</option>
@@ -54,9 +29,9 @@ order = 3
 		<button class="button button--small" type="button">Refresh</button>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Group</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Group</h2>
+	<div class="example-preview">
 		<div class="field-group">
 			<input class="field field-group-item" type="url" aria-label="Feed address" placeholder="https://">
 			<button class="button field-group-item" type="button">Add</button>
@@ -78,15 +53,15 @@ order = 3
 		</div>
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Invalid</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Invalid</h2>
+	<div class="example-preview">
 		<input class="field" type="url" aria-label="Feed address" value="plato.stanford.edu/rss" aria-invalid="true">
 	</div>
 </section>
-<section class="sheet-section">
-	<h2 class="sheet-heading">Disabled</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Disabled</h2>
+	<div class="example-preview">
 		<input class="field" type="search" aria-label="Search entries" placeholder="Search" disabled>
 		<input class="field" type="text" aria-label="Feed name" value="Stanford Encyclopedia of Philosophy" disabled>
 		<select class="field" aria-label="Sort" disabled>

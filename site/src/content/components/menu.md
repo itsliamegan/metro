@@ -4,34 +4,9 @@ summary = "Menus present an overlay of options for one item."
 order = 10
 +++
 
-<style>
-	.sheet-section {
-		display: flex;
-		flex-direction: column;
-		gap: var(--space-4);
-	}
-
-	.sheet-heading {
-		font-size: var(--type-5);
-	}
-
-	.sheet-examples {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: start;
-		gap: var(--space-4);
-		margin-block-start: var(--space-3);
-		padding: var(--space-7);
-
-		border: var(--rule-1) solid var(--color-rule);
-
-		background-color: var(--color-raised);
-	}
-</style>
-
-<section class="sheet-section">
-	<h2 class="sheet-heading">Default</h2>
-	<div class="sheet-examples">
+<section class="example">
+	<h2 class="example-title">Default</h2>
+	<div class="example-preview example-preview--start">
 		<div class="menu" role="menu" aria-label="Entry actions">
 			<button class="menu-item" type="button" role="menuitem">Mark as unread</button>
 			<button class="menu-item" type="button" role="menuitem">Save for later</button>
