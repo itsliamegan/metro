@@ -1,5 +1,5 @@
 build:
-	npx esbuild metro.css --bundle --outfile=dist/metro.css
+	npm run build
 
 lint:
 	npx biome check --write

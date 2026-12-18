@@ -1,6 +1,17 @@
 {
 	"name": "metro",
+	"version": "0.1.0",
 	"private": true,
+	"files": [
+		"dist"
+	],
+	"exports": {
+		".": "./dist/metro.css"
+	},
+	"scripts": {
+		"build": "esbuild src/metro.css --bundle --outfile=dist/metro.css",
+		"prepare": "npm run build"
+	},
 	"devDependencies": {
 		"@biomejs/biome": "2.5.14",
 		"esbuild": "0.28.2"
