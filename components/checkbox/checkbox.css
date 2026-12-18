@@ -1,0 +1,39 @@
+.checkbox {
+	appearance: none;
+	display: inline-grid;
+	place-content: center;
+	inline-size: 1rem;
+	block-size: 1rem;
+
+	border: var(--rule-1) solid var(--color-rule);
+	border-radius: var(--radius-2);
+	box-shadow: var(--shadow-field);
+
+	cursor: pointer;
+
+	background-color: var(--color-inset);
+
+	&::before {
+		inline-size: 0.625rem;
+		block-size: 0.625rem;
+		clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0, 43% 62%);
+
+		background-color: var(--color-neutral-1);
+	}
+
+	&:checked,
+	&:indeterminate {
+		border-color: light-dark(var(--color-neutral-9), var(--color-neutral-8));
+		box-shadow: var(--shadow-control);
+
+		background-color: var(--color-ink);
+
+		&::before {
+			content: "";
+		}
+	}
+
+	&:indeterminate::before {
+		clip-path: inset(40% 0);
+	}
+}

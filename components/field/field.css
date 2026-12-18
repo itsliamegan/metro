@@ -1,0 +1,91 @@
+.field {
+	--radius: var(--radius-3);
+
+	min-block-size: 2rem;
+	padding-inline: var(--space-4);
+
+	border: var(--rule-1) solid var(--color-rule);
+	border-radius: var(--radius);
+	box-shadow: var(--shadow-field);
+
+	font-size: var(--type-3);
+	line-height: var(--leading-1);
+
+	background-color: var(--color-inset);
+	color: var(--color-ink);
+
+	&::placeholder {
+		/* Firefox dims placeholders with opacity on top of their color */
+		opacity: 1;
+
+		color: var(--color-faint);
+	}
+
+	&[aria-invalid="true"] {
+		border-color: var(--color-danger);
+	}
+
+	&:is(select) {
+		appearance: none;
+		padding-inline-end: var(--space-8);
+
+		cursor: pointer;
+
+		/* A gradient chevron takes its color from the theme, which an SVG data URI cannot */
+		background-image:
+			linear-gradient(45deg, transparent 50%, var(--color-muted) 50%),
+			linear-gradient(135deg, var(--color-muted) 50%, transparent 50%);
+		background-position:
+			calc(100% - var(--space-6)) 50%,
+			calc(100% - var(--space-4)) 50%;
+		background-size: var(--space-2) var(--space-2);
+		background-repeat: no-repeat;
+	}
+
+	&:is(textarea) {
+		min-block-size: 5rem;
+		padding-block: var(--space-3);
+		resize: block;
+
+		line-height: var(--leading-2);
+	}
+
+	&.field--small {
+		--radius: var(--radius-2);
+
+		min-block-size: 1.625rem;
+
+		font-size: var(--type-2);
+	}
+}
+
+.field-group {
+	display: flex;
+
+	& > .field:not(select) {
+		flex: 1;
+		min-inline-size: 0;
+	}
+}
+
+.field-group-item {
+	border-radius: 0;
+
+	& + & {
+		margin-inline-start: calc(-1 * var(--rule-1));
+	}
+
+	&:first-child {
+		border-start-start-radius: var(--radius);
+		border-end-start-radius: var(--radius);
+	}
+
+	&:last-child {
+		border-start-end-radius: var(--radius);
+		border-end-end-radius: var(--radius);
+	}
+
+	&:is(:focus-visible, [aria-invalid="true"]) {
+		z-index: 1;
+	}
+}

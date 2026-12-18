@@ -1,0 +1,8 @@
+{
+	"name": "metro",
+	"private": true,
+	"devDependencies": {
+		"@biomejs/biome": "2.5.14",
+		"esbuild": "0.28.2"
+	}
+}

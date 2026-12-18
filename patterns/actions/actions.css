@@ -1,0 +1,30 @@
+.toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--space-4);
+	min-block-size: 3rem;
+	padding-block: var(--space-3);
+	padding-inline: var(--inset, var(--space-7));
+
+	border-block-end: var(--rule-1) solid var(--color-rule);
+
+	font-size: var(--type-3);
+
+	background-color: var(--color-raised);
+
+	& > .field {
+		flex: 0 1 16rem;
+	}
+
+	&.toolbar--selection {
+		background-color: var(--color-selected-tint);
+	}
+}
+
+.toolbar-end {
+	display: flex;
+	align-items: center;
+	gap: var(--space-4);
+	margin-inline-start: auto;
+}

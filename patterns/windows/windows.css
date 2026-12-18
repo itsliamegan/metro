@@ -1,0 +1,47 @@
+.window {
+	--inset: var(--space-7);
+
+	display: flex;
+	flex-direction: column;
+	block-size: 100dvh;
+
+	&.window--column {
+		--inset: max(var(--space-7), calc((100% - 40rem) / 2));
+	}
+}
+
+.window-panels {
+	display: flex;
+	flex: 1;
+	min-block-size: 0;
+}
+
+.panel {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	min-inline-size: 0;
+
+	background-color: var(--color-canvas);
+
+	& + .panel {
+		border-inline-start: var(--rule-1) solid var(--color-rule-strong);
+	}
+}
+
+.panel-body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	gap: var(--space-7);
+	padding-block: var(--space-7);
+	padding-inline: var(--inset, var(--space-7));
+	overflow: auto;
+
+	&.panel-body--flush {
+		gap: 0;
+		padding: 0;
+
+		background-color: var(--color-raised);
+	}
+}

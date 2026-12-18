@@ -1,0 +1,13 @@
+.empty {
+	padding-block: var(--space-8);
+	padding-inline: var(--inset, var(--space-6));
+}
+
+.empty-title {
+	font-size: var(--type-4);
+	font-weight: var(--weight-2);
+
+	.empty--failed > & {
+		color: var(--color-danger);
+	}
+}

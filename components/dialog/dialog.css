@@ -1,0 +1,32 @@
+.dialog {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-7);
+	inline-size: fit-content;
+	max-inline-size: min(24rem, calc(100% - 2 * var(--space-7)));
+	padding: var(--space-7);
+
+	border: var(--rule-1) solid var(--color-rule-strong);
+	border-radius: var(--radius-3);
+	box-shadow: var(--shadow-overlay);
+
+	font-size: var(--type-3);
+
+	background-color: var(--color-raised);
+	color: var(--color-ink);
+
+	/* Setting display above overrides the browser rule that hides a closed dialog */
+	&:not([open]) {
+		display: none;
+	}
+
+	&::backdrop {
+		background-color: var(--color-backdrop);
+	}
+}
+
+.dialog-actions {
+	display: flex;
+	justify-content: end;
+	gap: var(--space-4);
+}

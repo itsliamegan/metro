@@ -1,0 +1,105 @@
+.table {
+	inline-size: 100%;
+
+	border-collapse: collapse;
+
+	font-size: var(--type-3);
+
+	& :is(th, td) {
+		padding-block: var(--space-3);
+		padding-inline: var(--space-4);
+
+		text-align: start;
+
+		&:first-child {
+			padding-inline-start: var(--inset, var(--space-6));
+		}
+
+		&:last-child {
+			padding-inline-end: var(--inset, var(--space-6));
+		}
+	}
+
+	& thead th {
+		position: sticky;
+		inset-block-start: 0;
+		padding-block: var(--space-2);
+
+		border-block-end: var(--rule-1) solid var(--color-rule-strong);
+
+		font-size: var(--type-2);
+		font-weight: var(--weight-2);
+		color: var(--color-muted);
+
+		background-color: var(--color-neutral-2);
+	}
+
+	& .table-select {
+		inline-size: 1rem;
+		padding-inline-end: 0;
+	}
+
+	& .table-end {
+		text-align: end;
+		font-variant-numeric: tabular-nums;
+		white-space: nowrap;
+	}
+
+	& .table-heading th {
+		padding-block: var(--space-2);
+
+		border-block-end: var(--rule-1) solid var(--color-rule);
+
+		font-size: var(--type-2);
+		font-weight: var(--weight-2);
+		color: var(--color-muted);
+
+		background-color: var(--color-neutral-2);
+	}
+
+	& tbody + tbody > .table-heading th {
+		border-block-start: var(--rule-1) solid var(--color-rule);
+	}
+
+	& tbody tr:not(.table-heading) {
+		border-block-end: var(--rule-1) solid var(--color-rule);
+
+		&:last-child {
+			border-block-end: none;
+		}
+
+		& td {
+			block-size: 2.75rem;
+		}
+
+		&[data-unread] .table-title {
+			font-weight: var(--weight-3);
+		}
+
+		&:hover {
+			background-color: var(--color-hover);
+		}
+
+		&[aria-selected="true"] {
+			background-color: var(--color-selected);
+		}
+
+		&[aria-current] {
+			background-color: var(--color-selected-tint);
+
+			& > :first-child {
+				position: relative;
+			}
+
+			& > :first-child::before {
+				content: "";
+				position: absolute;
+				inset-block: 0;
+				inset-inline-start: 0;
+				inline-size: var(--rule-3);
+
+				background-color: var(--color-info);
+			}
+		}
+	}
+}

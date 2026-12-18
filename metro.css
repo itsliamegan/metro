@@ -1,0 +1,61 @@
+@import "./prelude.css";
+@import "./tokens.css";
+
+@import "./components/icon/icon.css";
+@import "./components/button/button.css";
+@import "./components/field/field.css";
+@import "./components/checkbox/checkbox.css";
+@import "./components/chip/chip.css";
+@import "./components/alert/alert.css";
+@import "./components/list/list.css";
+@import "./components/table/table.css";
+@import "./components/frame/frame.css";
+@import "./components/menu/menu.css";
+@import "./components/dialog/dialog.css";
+
+@import "./patterns/windows/windows.css";
+@import "./patterns/navigation/navigation.css";
+@import "./patterns/actions/actions.css";
+@import "./patterns/forms/forms.css";
+@import "./patterns/empty/empty.css";
+
+html {
+	font-size: var(--type-root);
+}
+
+body {
+	font-family: var(--font-sans);
+	font-size: var(--type-body);
+	line-height: var(--leading-2);
+	background-color: var(--color-canvas);
+	color: var(--color-ink);
+}
+
+h1,
+h2,
+h3,
+h4 {
+	line-height: var(--leading-1);
+	font-weight: var(--weight-3);
+}
+
+code,
+kbd,
+samp {
+	font-family: var(--font-mono);
+}
+
+a {
+	color: var(--color-link);
+}
+
+:where(button, input, select, textarea):disabled {
+	cursor: not-allowed;
+
+	opacity: 0.5;
+}
+
+:where(a, button, input, select, textarea, summary):focus-visible {
+	outline: var(--rule-2) solid var(--color-focus);
+	outline-offset: var(--rule-1);
+}

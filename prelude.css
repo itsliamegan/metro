@@ -1,0 +1,57 @@
+* {
+	box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+figure,
+blockquote,
+pre {
+	margin: 0;
+	padding: 0;
+}
+
+ul,
+ol {
+	list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	font-size: inherit;
+	font-weight: inherit;
+}
+
+input,
+select,
+option,
+button,
+textarea {
+	font-family: inherit;
+	font-size: inherit;
+	color: inherit;
+}
+
+button {
+	padding: 0;
+
+	border: none;
+
+	background-color: transparent;
+}
+
+hr {
+	margin: 0;
+
+	border: none;
+}
