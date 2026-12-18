@@ -194,6 +194,29 @@ body {
 
 	background-color: var(--color-canvas);
 
+	& .sheet-section {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-4);
+	}
+
+	& .sheet-heading {
+		font-size: var(--type-4);
+		font-weight: var(--weight-3);
+	}
+
+	& .sheet-examples {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: var(--space-4);
+		padding: var(--space-7);
+
+		border: var(--rule-1) solid var(--color-rule);
+		border-radius: var(--radius-3);
+
+		background-color: var(--color-raised);
+	}
 }
 
 .card-sentence {
