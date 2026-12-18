@@ -1,0 +1,46 @@
+{% layout "layouts/base" %}
+
+{% set about = site.item("about") %}
+{% set references = site.item("references") %}
+{% set groups = [site.collection("components"), site.collection("patterns")] %}
+{% set grouped = item in groups[0] or item in groups[1] %}
+
+<div class="layout">
+	<nav class="frame sidebar">
+		<div class="list">
+			{% for top in [about, references] %}
+			<a class="list-item" href="{{ urls.item(top) }}"{% if top == item %} aria-current="page"{% endif %}><span class="list-title">{{ top.field("title") }}</span></a>
+			{% endfor %}
+		</div>
+		{% for group in groups %}
+		<details class="list-group"{% if item in group or not grouped %} open{% endif %}>
+			<summary class="list-heading">{{ group.index.field("title") }}</summary>
+			<div class="list">
+				{% for entry in group %}
+				<a class="list-item" href="{{ urls.item(entry) }}"{% if entry == item %} aria-current="page"{% endif %}><span class="list-title">{{ entry.field("title") }}</span></a>
+				{% endfor %}
+			</div>
+		</details>
+		{% endfor %}
+	</nav>
+	<article class="card">
+		<header class="card-head">
+			<a class="mark card-mark card-mark--small" href="{{ urls.route("home") }}">Metro</a>
+			<h1 class="card-title">{{ item.field("title") }}</h1>
+			<button class="title-menu" type="button" popovertarget="siblings">{{ item.field("title") }}<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg></button>
+		</header>
+		{{ content }}
+	</article>
+</div>
+<div class="menu siblings" id="siblings" popover>
+	{% for top in [about, references] %}
+	<a class="menu-item" href="{{ urls.item(top) }}"{% if top == item %} aria-current="page"{% endif %}>{{ top.field("title") }}</a>
+	{% endfor %}
+	{% for group in groups %}
+	<hr class="menu-separator">
+	<p class="siblings-label">{{ group.index.field("title") }}</p>
+	{% for entry in group %}
+	<a class="menu-item" href="{{ urls.item(entry) }}"{% if entry == item %} aria-current="page"{% endif %}>{{ entry.field("title") }}</a>
+	{% endfor %}
+	{% endfor %}
+</div>

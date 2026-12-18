@@ -1,0 +1,36 @@
+{% layout "layouts/base" %}
+
+{% section "title" %}Metro{% endsection %}
+
+<article class="card">
+	<header class="card-head"><h1 class="mark card-mark">Metro</h1></header>
+	<div class="card-body">
+		<div class="lede">{{ item.body }}</div>
+		{% set principles = site.item("principles") %}
+		<section class="card-section card-section--principles" id="{{ principles.name }}">
+			<h2>{{ principles.field("title") }}</h2>
+			{{ principles.body }}
+		</section>
+		{% set tokens = site.item("tokens") %}
+		<section class="card-section" id="{{ tokens.name }}">
+			<h2>{{ tokens.field("title") }}</h2>
+			{{ tokens.body }}
+		</section>
+		{% for group in [site.collection("components"), site.collection("patterns")] %}
+		<section class="card-section" id="{{ group.index.name }}">
+			<h2>{{ group.index.field("title") }}</h2>
+			{{ group.index.body }}
+			<nav class="entries">
+				{% for entry in group %}
+				<a class="button" href="{{ urls.item(entry) }}">{{ entry.field("title") }}</a>
+				{% endfor %}
+			</nav>
+		</section>
+		{% endfor %}
+		{% set inspiration = site.item("inspiration") %}
+		<section class="card-section" id="{{ inspiration.name }}">
+			<h2>{{ inspiration.field("title") }}</h2>
+			{{ inspiration.body }}
+		</section>
+	</div>
+</article>

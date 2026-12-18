@@ -1,0 +1,30 @@
+[assets]
+scripts = []
+styles = ["main"]
+
+[collections.components]
+sort = "order"
+
+[collections.patterns]
+sort = "order"
+
+[[routes]]
+name = "home"
+path = "/"
+view = "home"
+item = "about"
+
+[[routes]]
+path = "/references"
+view = "references"
+item = "references"
+
+[[routes]]
+path = "/components/{name}"
+view = "sheet"
+collection = "components"
+
+[[routes]]
+path = "/patterns/{name}"
+view = "sheet"
+collection = "patterns"

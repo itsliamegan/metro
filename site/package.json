@@ -1,0 +1,9 @@
+{
+	"private": true,
+	"dependencies": {
+		"metro": "file:.."
+	},
+	"devDependencies": {
+		"esbuild": "0.28.2"
+	}
+}
