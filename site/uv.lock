@@ -39,7 +39,7 @@ wheels = [
 [[package]]
 name = "eden"
 version = "0.1.0"
-source = { git = "https://github.com/itsliamegan/eden?branch=main#7b6ed8dd7ae639c90397078a4a54dfa0447cbb99" }
+source = { git = "https://github.com/itsliamegan/eden?branch=main#b34c992e48c0c44ffe8d31ca8d9fb0af626bf848" }
 dependencies = [
     { name = "cattrs" },
     { name = "helios-assets" },
@@ -55,7 +55,7 @@ dependencies = [
 [[package]]
 name = "helios-assets"
 version = "0.1"
-source = { git = "https://github.com/itsliamegan/helios?subdirectory=packages%2Fassets&branch=main#014035acb30dfacdaa394db03ecf9b21b2c2480c" }
+source = { git = "https://github.com/itsliamegan/helios?subdirectory=packages%2Fassets&branch=main#b89267999e428b7b14a11e5ada82b460a46be979" }
 dependencies = [
     { name = "markupsafe" },
 ]
@@ -63,12 +63,12 @@ dependencies = [
 [[package]]
 name = "helios-url"
 version = "0.1"
-source = { git = "https://github.com/itsliamegan/helios?subdirectory=packages%2Furl&branch=main#014035acb30dfacdaa394db03ecf9b21b2c2480c" }
+source = { git = "https://github.com/itsliamegan/helios?subdirectory=packages%2Furl&branch=main#b89267999e428b7b14a11e5ada82b460a46be979" }
 
 [[package]]
 name = "helios-view"
 version = "0.1"
-source = { git = "https://github.com/itsliamegan/helios?subdirectory=packages%2Fview&branch=main#014035acb30dfacdaa394db03ecf9b21b2c2480c" }
+source = { git = "https://github.com/itsliamegan/helios?subdirectory=packages%2Fview&branch=main#b89267999e428b7b14a11e5ada82b460a46be979" }
 dependencies = [
     { name = "jinja2" },
     { name = "luna" },

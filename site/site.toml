@@ -21,10 +21,10 @@ item = "references"
 
 [[routes]]
 path = "/components/{name}"
-view = "sheet"
+view = "example"
 collection = "components"
 
 [[routes]]
 path = "/patterns/{name}"
-view = "sheet"
+view = "example"
 collection = "patterns"

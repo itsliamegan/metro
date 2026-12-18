@@ -6,31 +6,39 @@
 	<header class="page-header"><h1 class="mark">Metro</h1></header>
 	<div class="page-body">
 		<div class="page-lede">{{ item.body }}</div>
-		{% set principles = site.item("principles") %}
-		<section class="page-section page-section--ruled" id="{{ principles.name }}">
-			<h2>{{ principles.field("title") }}</h2>
-			{{ principles.body }}
+		<section class="page-section page-section--ruled" id="principles">
+			<h2>{{ site.item("principles").field("title") }}</h2>
+			{{ site.item("principles").body }}
 		</section>
-		{% set tokens = site.item("tokens") %}
-		<section class="page-section" id="{{ tokens.name }}">
-			<h2>{{ tokens.field("title") }}</h2>
-			{{ tokens.body }}
+		<section class="page-section" id="tokens">
+			<h2>{{ site.item("tokens").field("title") }}</h2>
+			{{ site.item("tokens").body }}
 		</section>
-		{% for group in [site.collection("components"), site.collection("patterns")] %}
-		<section class="page-section" id="{{ group.index.name }}">
-			<h2>{{ group.index.field("title") }}</h2>
-			{{ group.index.body }}
+		<section class="page-section" id="components">
+			<h2>{{ site.collection("components").index.field("title") }}</h2>
+			{{ site.collection("components").index.body }}
 			<nav class="link-grid">
-				{% for entry in group %}
-				<a class="button" href="{{ urls.item(entry) }}">{{ entry.field("title") }}</a>
+				{% for entry in site.collection("components") %}
+				<a class="button" href="{{ urls.item(entry) }}">
+					{{ entry.field("title") }}
+				</a>
 				{% endfor %}
 			</nav>
 		</section>
-		{% endfor %}
-		{% set inspiration = site.item("inspiration") %}
-		<section class="page-section" id="{{ inspiration.name }}">
-			<h2>{{ inspiration.field("title") }}</h2>
-			{{ inspiration.body }}
+		<section class="page-section" id="patterns">
+			<h2>{{ site.collection("patterns").index.field("title") }}</h2>
+			{{ site.collection("patterns").index.body }}
+			<nav class="link-grid">
+				{% for entry in site.collection("patterns") %}
+				<a class="button" href="{{ urls.item(entry) }}">
+					{{ entry.field("title") }}
+				</a>
+				{% endfor %}
+			</nav>
+		</section>
+		<section class="page-section" id="inspiration">
+			<h2>{{ site.item("inspiration").field("title") }}</h2>
+			{{ site.item("inspiration").body }}
 		</section>
 	</div>
 </article>

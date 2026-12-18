@@ -9,10 +9,8 @@ build:
 lint:
 	npx biome check --write
 
-[working-directory: "site"]
 site: build
-	uv run eden build
+	uv run --project site eden build site
 
-[working-directory: "site"]
 serve: build
-	uv run eden serve
+	uv run --project site eden serve site
