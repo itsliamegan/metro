@@ -1,0 +1,11 @@
+name = "metro"
+compatibility_date = "2026-12-18"
+workers_dev = false
+preview_urls = false
+
+[assets]
+directory = "public"
+
+[[routes]]
+pattern = "metro.liamegan.com"
+custom_domain = true

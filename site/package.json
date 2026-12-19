@@ -4,6 +4,7 @@
 		"metro": "file:.."
 	},
 	"devDependencies": {
-		"esbuild": "0.28.2"
+		"esbuild": "0.28.2",
+		"wrangler": "4.151.2"
 	}
 }

@@ -14,3 +14,6 @@ site: build
 
 serve: build
 	uv run --project site eden serve site
+
+deploy: site
+	cd site && npx wrangler deploy
