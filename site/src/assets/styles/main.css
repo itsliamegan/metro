@@ -113,6 +113,10 @@ body {
 }
 
 @media (width < 62.75rem) {
+	body {
+		padding: 0;
+	}
+
 	.site {
 		grid-template-columns: minmax(0, 1fr);
 
@@ -120,7 +124,16 @@ body {
 			grid-column: 1;
 			max-inline-size: var(--main);
 			margin-inline: auto;
+
+			border: none;
+			border-radius: 0;
+			box-shadow: none;
 		}
+	}
+
+	.page-body.page-body--examples,
+	.example-preview {
+		padding: var(--space-6);
 	}
 
 	.site-nav {
