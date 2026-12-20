@@ -64,6 +64,7 @@
 
 	& > .field:not(select) {
 		flex: 1;
+		inline-size: 100%;
 		min-inline-size: 0;
 	}
 }
