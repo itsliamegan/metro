@@ -4,9 +4,6 @@ summary = "Lists display rows of items that have irregular data or are fairly se
 order = 7
 +++
 
-<svg width="0" height="0" style="position: absolute" aria-hidden="true">
-	<symbol id="overflow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1" /><circle cx="12" cy="12" r="1" /><circle cx="19" cy="12" r="1" /></symbol>
-</svg>
 <section class="example">
 	<h2 class="example-title">Default</h2>
 	<div class="example-preview example-preview--stack">
@@ -18,27 +15,27 @@ order = 7
 			<li class="list-item" aria-current="true">
 				<div class="list-body"><span class="list-title">Existentialism</span></div>
 				<span class="list-meta">Dec 15, 2026</span>
-				<button class="button button--icon button--bare button--small list-action" type="button" aria-label="Entry actions"><svg class="icon" aria-hidden="true"><use href="#overflow" /></svg></button>
+				<button class="button button--icon button--bare button--small list-action" type="button" aria-label="Entry actions"><svg class="icon" aria-hidden="true"><use href="/icons/overflow.svg#icon" /></svg></button>
 			</li>
 			<li class="list-item" data-unread>
 				<div class="list-body"><span class="list-title">Jean-Paul Sartre</span></div>
 				<span class="list-meta">Jul 10, 2026</span>
-				<button class="button button--icon button--bare button--small list-action" type="button" aria-label="Entry actions"><svg class="icon" aria-hidden="true"><use href="#overflow" /></svg></button>
+				<button class="button button--icon button--bare button--small list-action" type="button" aria-label="Entry actions"><svg class="icon" aria-hidden="true"><use href="/icons/overflow.svg#icon" /></svg></button>
 			</li>
 			<li class="list-item" data-unread>
 				<div class="list-body"><span class="list-title">Friedrich Nietzsche</span></div>
 				<span class="list-meta">Jun 25, 2026</span>
-				<button class="button button--icon button--bare button--small list-action" type="button" aria-label="Entry actions"><svg class="icon" aria-hidden="true"><use href="#overflow" /></svg></button>
+				<button class="button button--icon button--bare button--small list-action" type="button" aria-label="Entry actions"><svg class="icon" aria-hidden="true"><use href="/icons/overflow.svg#icon" /></svg></button>
 			</li>
 			<li class="list-item">
 				<div class="list-body"><span class="list-title">Georg Wilhelm Friedrich Hegel</span></div>
 				<span class="list-meta">Sep 19, 2025</span>
-				<button class="button button--icon button--bare button--small list-action" type="button" aria-label="Entry actions"><svg class="icon" aria-hidden="true"><use href="#overflow" /></svg></button>
+				<button class="button button--icon button--bare button--small list-action" type="button" aria-label="Entry actions"><svg class="icon" aria-hidden="true"><use href="/icons/overflow.svg#icon" /></svg></button>
 			</li>
 			<li class="list-item">
 				<div class="list-body"><span class="list-title">Karl Marx</span></div>
 				<span class="list-meta">Mar 27, 2025</span>
-				<button class="button button--icon button--bare button--small list-action" type="button" aria-label="Entry actions"><svg class="icon" aria-hidden="true"><use href="#overflow" /></svg></button>
+				<button class="button button--icon button--bare button--small list-action" type="button" aria-label="Entry actions"><svg class="icon" aria-hidden="true"><use href="/icons/overflow.svg#icon" /></svg></button>
 			</li>
 			</ul>
 		</section>

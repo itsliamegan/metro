@@ -34,7 +34,7 @@
 			inline-size: var(--space-7);
 			block-size: var(--space-7);
 			margin-inline-start: auto;
-			mask: var(--icon-expand) center / contain no-repeat;
+			mask: var(--icon-expand) center / 0.875rem no-repeat;
 
 			background-color: var(--color-muted);
 		}

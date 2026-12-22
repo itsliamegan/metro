@@ -4,10 +4,6 @@ summary = "Navigation bars and headers offer movement and predictably illustrate
 order = 2
 +++
 
-<svg width="0" height="0" style="position: absolute" aria-hidden="true">
-	<symbol id="back" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6" /></symbol>
-	<symbol id="refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /></symbol>
-</svg>
 <section class="example">
 	<h2 class="example-title">Tabs</h2>
 	<div class="example-preview example-preview--bleed">
@@ -50,7 +46,7 @@ order = 2
 			<div class="navigation-header-row">
 				<h3 class="navigation-header-title">Unread</h3>
 				<div class="navigation-header-actions">
-					<button class="button button--icon button--bare" type="button" aria-label="Refresh"><svg class="icon" aria-hidden="true"><use href="#refresh" /></svg></button>
+					<button class="button button--icon button--bare" type="button" aria-label="Refresh"><svg class="icon" aria-hidden="true"><use href="/icons/refresh.svg#icon" /></svg></button>
 					<button class="button button--primary" type="button">Mark all read</button>
 				</div>
 			</div>
@@ -75,7 +71,7 @@ order = 2
 	<div class="example-preview example-preview--bleed">
 		<header class="navigation-header navigation-header--detail">
 			<div class="navigation-header-row">
-				<button class="button button--icon button--bare" type="button" aria-label="Back"><svg class="icon" aria-hidden="true"><use href="#back" /></svg></button>
+				<button class="button button--icon button--bare" type="button" aria-label="Back"><svg class="icon" aria-hidden="true"><use href="/icons/back.svg#icon" /></svg></button>
 				<h3 class="navigation-header-title">Existentialism</h3>
 				<span class="chip">Revised</span>
 				<div class="navigation-header-actions">
@@ -91,7 +87,7 @@ order = 2
 	<div class="example-preview example-preview--bleed">
 		<header class="navigation-header navigation-header--detail">
 			<div class="navigation-header-row">
-				<button class="button button--icon button--bare" type="button" aria-label="Back"><svg class="icon" aria-hidden="true"><use href="#back" /></svg></button>
+				<button class="button button--icon button--bare" type="button" aria-label="Back"><svg class="icon" aria-hidden="true"><use href="/icons/back.svg#icon" /></svg></button>
 				<h3 class="navigation-header-title">Critical Theory (Frankfurt School)</h3>
 				<span class="chip">New</span>
 				<div class="navigation-header-actions">

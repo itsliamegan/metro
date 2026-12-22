@@ -1,0 +1,7 @@
+<svg id="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+	<title>Refresh</title>
+	<path d="M3.11 8.78A7 7 0 0 1 14.95 5.05" />
+	<path d="M18 2v6h-6z" fill="currentColor" stroke="none" />
+	<path d="M16.89 11.22A7 7 0 0 1 5.05 14.95" />
+	<path d="M2 18v-6h6z" fill="currentColor" stroke="none" />
+</svg>

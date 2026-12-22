@@ -69,6 +69,11 @@ body {
 	anchor-name: --title;
 
 	& .icon {
+		position: relative;
+		inset-block-start: 1px;
+		inline-size: 1em;
+		block-size: 1em;
+
 		color: var(--color-muted);
 	}
 

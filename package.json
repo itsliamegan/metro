@@ -9,7 +9,7 @@
 		".": "./dist/metro.css"
 	},
 	"scripts": {
-		"build": "esbuild src/metro.css --bundle --outfile=dist/metro.css",
+		"build": "esbuild src/metro.css --bundle --loader:.svg=dataurl --outfile=dist/metro.css",
 		"prepare": "npm run build"
 	},
 	"devDependencies": {
