@@ -5,6 +5,16 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<title>{{ sections["title"] or item.field("title") }}</title>
 
+		<meta property="og:type" content="website">
+		<meta property="og:site_name" content="Metro">
+		<meta property="og:title" content="{{ sections["title"] or item.field("title") }}">
+		<meta
+			property="og:description"
+			content="{{ item.field("summary") or "A visual language and design system for personal software." }}"
+		>
+		<meta property="og:url" content="{{ urls.path(page.path, absolute=True) }}">
+		<meta property="og:image" content="{{ urls.path("/preview.png", absolute=True) }}">
+
 		{{ assets.style("main") }}
 	</head>
 	<body>

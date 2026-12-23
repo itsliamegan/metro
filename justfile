@@ -15,5 +15,8 @@ site: build
 serve: build
 	uv run --project site eden serve site
 
+preview:
+	cd site && npx playwright install firefox && node social/render.js
+
 deploy: site
 	cd site && npx wrangler deploy
