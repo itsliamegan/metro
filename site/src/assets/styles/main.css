@@ -117,7 +117,7 @@ body {
 	color: var(--color-muted);
 }
 
-@media (width < 62.75rem) {
+@media (width < 67.25rem) {
 	body {
 		padding: 0;
 	}

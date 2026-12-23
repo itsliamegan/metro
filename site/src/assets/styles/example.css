@@ -1,4 +1,5 @@
 .example {
+	container: example / inline-size;
 	display: flex;
 	flex-direction: column;
 	gap: var(--space-4);
@@ -65,10 +66,6 @@
 		& > .window {
 			block-size: 100%;
 		}
-
-		& > .window:has(.pane + .pane) {
-			min-inline-size: 48rem;
-		}
 	}
 
 	&.example-preview--canvas {
@@ -81,6 +78,11 @@
 
 		&.example-preview--window {
 			block-size: 40rem;
+
+			/* The first copy already has the phone layout here, inside its borders. */
+			@container example (width < 722px) {
+				display: none;
+			}
 		}
 	}
 }

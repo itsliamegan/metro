@@ -82,16 +82,16 @@
 	font-size: var(--type-5);
 }
 
+:is(.page-section, .page-body--prose, .page-body--examples) > :is(p, ul) {
+	max-inline-size: 42rem;
+}
+
 :is(.page-section, .page-body--prose) {
 	& h2 {
 		margin-block-end: var(--space-6);
 
 		font-size: var(--type-5);
 		font-weight: var(--weight-3);
-	}
-
-	& > :is(p, ul) {
-		max-inline-size: 42rem;
 	}
 
 	& > * + :is(p, nav) {
