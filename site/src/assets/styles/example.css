@@ -46,8 +46,6 @@
 
 	&.example-preview--bleed,
 	&.example-preview--window {
-		--inset: var(--space-7);
-
 		flex-direction: column;
 		flex-wrap: nowrap;
 		align-items: stretch;

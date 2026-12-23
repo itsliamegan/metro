@@ -1,6 +1,6 @@
 .empty {
 	padding-block: var(--space-8);
-	padding-inline: var(--inset, var(--space-6));
+	padding-inline: var(--space-6);
 }
 
 .empty-title {

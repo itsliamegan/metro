@@ -4,7 +4,7 @@
 	align-items: baseline;
 	gap: var(--space-3) var(--space-6);
 	padding-block: var(--space-4);
-	padding-inline: var(--inset, var(--space-6));
+	padding-inline: var(--space-6);
 
 	border-block-end: var(--rule-1) solid var(--color-rule);
 

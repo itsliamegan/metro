@@ -5,7 +5,7 @@
 	gap: var(--space-4);
 	min-block-size: 3rem;
 	padding-block: var(--space-3);
-	padding-inline: var(--inset, var(--space-7));
+	padding-inline: var(--space-6);
 
 	border-block-end: var(--rule-1) solid var(--color-rule);
 

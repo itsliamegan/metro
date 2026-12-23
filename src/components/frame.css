@@ -1,6 +1,4 @@
 .frame {
-	--inset: var(--space-6);
-
 	display: flex;
 	flex-direction: column;
 	overflow: hidden;
@@ -9,6 +7,15 @@
 	border-radius: var(--radius-3);
 
 	background-color: var(--color-raised);
+
+	@container window (width < 720px) {
+		:is(.pane-body:not(.pane-body--flush), .pane-columns > *) > & {
+			margin-inline: calc(-1 * var(--space-6));
+
+			border-inline: none;
+			border-radius: 0;
+		}
+	}
 }
 
 .frame-title {
