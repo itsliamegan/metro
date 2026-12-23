@@ -39,7 +39,7 @@ wheels = [
 [[package]]
 name = "eden"
 version = "0.1.0"
-source = { git = "https://github.com/itsliamegan/eden?branch=main#5d9f4e23cd866ba45afcd2aa7b2d4f4a7809f0bd" }
+source = { git = "https://github.com/itsliamegan/eden?branch=main#cb249e13800e57c680510655236990a0c9765168" }
 dependencies = [
     { name = "cattrs" },
     { name = "helios-assets" },
