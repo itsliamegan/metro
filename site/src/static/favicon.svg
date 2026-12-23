@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+	<title>Metro</title>
+	<style>
+		.ink { fill: #252525; }
+		.raised { fill: #fff; }
+
+		@media (prefers-color-scheme: dark) {
+			.ink { fill: #e4e4e4; }
+			.raised { fill: #1e1e1e; }
+		}
+	</style>
+	<path class="ink" d="M0 0h64v64H0z"/>
+	<path class="raised" d="M7 49.38H11.3V14.62H7V10.56H22.48L32.06 31.2H32.31L41.28 10.56H57V14.62H52.7V49.38H57V53.44H38.45V49.38H42.75V18.12H42.38L38.82 27.09L29.42 46.86L20.08 27.09L16.46 18.12H16.09V49.38H20.39V53.44H7Z"/>
+</svg>
