@@ -11,7 +11,7 @@ order = 5
 </section>
 <section class="example">
 	<h2 class="example-title">Page failure</h2>
-	<div class="example-preview example-preview--bleed example-preview--canvas"><header class="navigation-header"><div class="navigation-header-row"><h3 class="navigation-header-title">Unread</h3><div class="navigation-header-actions"><button class="button button--icon button--bare" type="button" aria-label="Refresh"><svg class="icon" aria-hidden="true"><use href="/icons/refresh.svg#icon" /></svg></button><button class="button button--primary" type="button">Mark all read</button></div></div><div class="navigation-header-summary"><p>5 entries · Refreshed Dec 17, 2026</p></div></header><div class="panel-body"><div class="alert alert--danger" role="alert"><p class="alert-message">Couldn’t reach the server.</p></div></div></div>
+	<div class="example-preview example-preview--bleed example-preview--canvas"><header class="navigation-header"><div class="navigation-header-row"><h3 class="navigation-header-title">Unread</h3><div class="navigation-header-actions"><button class="button button--icon button--bare" type="button" aria-label="Refresh"><svg class="icon" aria-hidden="true"><use href="/icons/refresh.svg#icon" /></svg></button><button class="button button--primary" type="button">Mark all read</button></div></div><div class="navigation-header-summary"><p>5 entries · Refreshed Dec 17, 2026</p></div></header><div class="pane-body"><div class="alert alert--danger" role="alert"><p class="alert-message">Couldn’t reach the server.</p></div></div></div>
 </section>
 <section class="example">
 	<h2 class="example-title">Item status</h2>
@@ -21,5 +21,5 @@ order = 5
 </section>
 <section class="example">
 	<h2 class="example-title">View status</h2>
-	<div class="example-preview example-preview--bleed example-preview--canvas"><header class="navigation-header navigation-header--detail"><div class="navigation-header-row"><button class="button button--icon button--bare" type="button" aria-label="Back"><svg class="icon" aria-hidden="true"><use href="/icons/back.svg#icon" /></svg></button><h3 class="navigation-header-title">Stanford Encyclopedia of Philosophy</h3></div></header><div class="panel-body"><div class="alert" role="status"><p class="alert-message">Showing unread entries only.</p><button class="button button--small" type="button">Show all</button></div></div></div>
+	<div class="example-preview example-preview--bleed example-preview--canvas"><header class="navigation-header navigation-header--detail"><div class="navigation-header-row"><button class="button button--icon button--bare" type="button" aria-label="Back"><svg class="icon" aria-hidden="true"><use href="/icons/back.svg#icon" /></svg></button><h3 class="navigation-header-title">Stanford Encyclopedia of Philosophy</h3></div></header><div class="pane-body"><div class="alert" role="status"><p class="alert-message">Showing unread entries only.</p><button class="button button--small" type="button">Show all</button></div></div></div>
 </section>

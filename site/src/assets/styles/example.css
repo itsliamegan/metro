@@ -68,7 +68,7 @@
 			block-size: 100%;
 		}
 
-		& > .window:has(.panel + .panel) {
+		& > .window:has(.pane + .pane) {
 			min-inline-size: 48rem;
 		}
 	}

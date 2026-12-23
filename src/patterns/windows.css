@@ -10,13 +10,13 @@
 	}
 }
 
-.window-panels {
+.window-panes {
 	display: flex;
 	flex: 1;
 	min-block-size: 0;
 }
 
-.panel {
+.pane {
 	display: flex;
 	flex: 1;
 	flex-direction: column;
@@ -24,12 +24,12 @@
 
 	background-color: var(--color-canvas);
 
-	& + .panel {
+	& + .pane {
 		border-inline-start: var(--rule-1) solid var(--color-rule-strong);
 	}
 }
 
-.panel-body {
+.pane-body {
 	display: flex;
 	flex: 1;
 	flex-direction: column;
@@ -38,7 +38,7 @@
 	padding-inline: var(--inset, var(--space-7));
 	overflow: auto;
 
-	&.panel-body--flush {
+	&.pane-body--flush {
 		gap: 0;
 		padding: 0;
 
