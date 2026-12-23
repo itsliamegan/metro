@@ -44,4 +44,13 @@
 		--edge: var(--color-red-2);
 		--text: var(--color-danger);
 	}
+
+	@container window (width < 720px) {
+		:is(.pane-body:not(.pane-body--flush), .pane-columns > *) > & {
+			margin-inline: calc(-1 * var(--space-6));
+
+			border-inline: none;
+			border-radius: 0;
+		}
+	}
 }

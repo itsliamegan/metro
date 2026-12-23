@@ -14,6 +14,19 @@
 		border-block-start: var(--rule-1) solid var(--color-rule-strong);
 		border-block-end: none;
 	}
+
+	.window-bar > & {
+		flex: 1;
+
+		border: none;
+
+		background-color: transparent;
+
+		@container window (width < 720px) {
+			flex: none;
+			padding-inline: 0;
+		}
+	}
 }
 
 .navigation-tabs-mark {
@@ -27,6 +40,12 @@
 	& svg {
 		inline-size: 1.375rem;
 		block-size: 1.375rem;
+	}
+
+	@container window (width < 720px) {
+		.window-bar & {
+			display: none;
+		}
 	}
 }
 
@@ -59,6 +78,12 @@
 	.navigation-tabs--bottom & {
 		flex: 1;
 	}
+
+	@container window (width < 720px) {
+		.window-bar & {
+			flex: 1;
+		}
+	}
 }
 
 .navigation-tabs-end {
@@ -87,25 +112,59 @@
 			color: var(--color-ink);
 		}
 	}
+
+	@container window (width < 720px) {
+		.window-bar & {
+			display: none;
+		}
+	}
 }
 
 .navigation-header {
 	border-block-end: var(--rule-1) solid light-dark(var(--color-ink), var(--color-neutral-7));
 
 	background-color: var(--color-raised);
+
+	/* Without a box of its own, the header lets its row stick to the pane. */
+	@container window (width < 720px) {
+		display: contents;
+	}
 }
 
 .navigation-header-row {
+	--inset-top: env(safe-area-inset-top, 0px);
+
 	display: flex;
 	flex-wrap: wrap;
 	align-items: center;
 	gap: var(--space-5);
 	min-block-size: 3.5rem;
 	padding-block: var(--space-4);
-	padding-inline: var(--inset, var(--space-6));
+	padding-inline: var(--space-6);
 
 	& > .button--bare:first-child {
 		margin-inline-start: calc(-1 * var(--space-3));
+	}
+
+	/* iOS blurs a band below the status bar of an installed application. Add a
+	little extra spacing when the app is installed as a PWA so the shell isn't
+	blurred.
+	*/
+	@media (display-mode: standalone) {
+		--inset-top: calc(env(safe-area-inset-top, 0px) + 1rem);
+	}
+
+	@container window (width < 720px) {
+		position: sticky;
+		inset-block-start: 0;
+		z-index: 1;
+		flex-shrink: 0;
+		min-block-size: calc(3.5rem + var(--inset-top));
+		padding-block-start: calc(var(--space-4) + var(--inset-top));
+
+		border-block-end: var(--rule-1) solid light-dark(var(--color-ink), var(--color-neutral-7));
+
+		background-color: var(--color-raised);
 	}
 }
 
@@ -131,6 +190,18 @@
 	.navigation-header--small & {
 		font-size: var(--type-5);
 	}
+
+	@container window (width < 720px) {
+		font-size: var(--type-6);
+
+		.navigation-header--detail & {
+			font-size: var(--type-5);
+		}
+
+		.navigation-header--small & {
+			font-size: var(--type-4);
+		}
+	}
 }
 
 .navigation-header-actions {
@@ -145,7 +216,7 @@
 	flex-wrap: wrap;
 	gap: var(--space-4) var(--space-8);
 	padding-block: var(--space-4);
-	padding-inline: var(--inset, var(--space-6));
+	padding-inline: var(--space-6);
 
 	border-block-start: var(--rule-1) solid var(--color-rule);
 
@@ -153,4 +224,11 @@
 
 	background-color: var(--color-quiet);
 	color: var(--color-muted);
+
+	@container window (width < 720px) {
+		flex-shrink: 0;
+
+		border-block-start: none;
+		border-block-end: var(--rule-1) solid var(--color-rule);
+	}
 }

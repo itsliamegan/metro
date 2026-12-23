@@ -1,12 +1,32 @@
 .window {
-	--inset: var(--space-6);
-
+	container: window / inline-size;
 	display: flex;
 	flex-direction: column;
 	block-size: 100dvh;
+}
 
-	&.window--column {
-		--inset: max(var(--space-6), calc((100% - 40rem) / 2));
+.window-bar {
+	display: flex;
+
+	border-block-end: var(--rule-1) solid var(--color-rule-strong);
+
+	background-color: var(--color-quiet);
+
+	& > * + * {
+		border-inline-start: var(--rule-1) solid var(--color-rule);
+	}
+
+	@container window (width < 720px) {
+		order: 1;
+		flex-direction: column-reverse;
+		padding-block-end: env(safe-area-inset-bottom, 0px);
+
+		border-block-start: var(--rule-1) solid var(--color-rule-strong);
+		border-block-end: none;
+		& > * + * {
+			border-inline-start: none;
+			border-block-end: var(--rule-1) solid var(--color-rule);
+		}
 	}
 }
 
@@ -14,6 +34,12 @@
 	display: flex;
 	flex: 1;
 	min-block-size: 0;
+
+	/* A grid ignores the flex sizes that an application gives its panes. */
+	@container window (width < 720px) {
+		display: grid;
+		grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+	}
 }
 
 .pane {
@@ -27,6 +53,23 @@
 	& + .pane {
 		border-inline-start: var(--rule-1) solid var(--color-rule-strong);
 	}
+
+	@container window (width < 720px) {
+		overflow: auto;
+
+		&:is(main) {
+			inline-size: auto;
+			max-inline-size: none;
+		}
+
+		&:not(main) {
+			display: none;
+		}
+
+		& + .pane {
+			border-inline-start: none;
+		}
+	}
 }
 
 .pane-body {
@@ -35,11 +78,15 @@
 	flex-direction: column;
 	gap: var(--space-6);
 	padding-block: var(--space-6);
-	padding-inline: var(--inset, var(--space-6));
+	padding-inline: var(--space-6);
 	overflow: auto;
 
 	& > * {
 		flex-shrink: 0;
+	}
+
+	&.pane-body--narrow {
+		padding-inline: max(var(--space-6), calc((100% - var(--narrow-width, 40rem)) / 2));
 	}
 
 	&.pane-body--flush {
@@ -47,5 +94,32 @@
 		padding: 0;
 
 		background-color: var(--color-raised);
+	}
+
+	@container window (width < 720px) {
+		flex: 1 0 auto;
+		overflow: visible;
+
+		&.pane-body--narrow {
+			padding-inline: var(--space-6);
+		}
+	}
+}
+
+.pane-columns {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 22rem;
+	align-items: start;
+	gap: var(--space-6);
+
+	& > * {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-6);
+		min-inline-size: 0;
+	}
+
+	@container window (width < 720px) {
+		grid-template-columns: minmax(0, 1fr);
 	}
 }
