@@ -1,4 +1,4 @@
-@import "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Roboto+Mono:wght@400;500&family=IBM+Plex+Serif:wght@700&display=swap";
+@import "./fonts.css";
 @import "metro";
 @import "./page.css";
 @import "./example.css";

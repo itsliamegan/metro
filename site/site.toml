@@ -3,6 +3,7 @@ url = "https://metro.liamegan.com"
 [assets]
 scripts = []
 styles = ["main"]
+fonts = ["ibm_plex_serif_bold", "inter", "roboto_mono"]
 
 [collections.components]
 sort = "order"
