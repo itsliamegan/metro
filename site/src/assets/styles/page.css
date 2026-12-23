@@ -115,6 +115,13 @@
 	}
 }
 
+.page-body--examples > h2 {
+	margin-block-start: var(--space-7);
+
+	font-size: var(--type-5);
+	font-weight: var(--weight-3);
+}
+
 .page-section--ruled > ul {
 	padding-inline-start: 0;
 

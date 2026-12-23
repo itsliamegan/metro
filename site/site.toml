@@ -1,8 +1,8 @@
 url = "https://metro.liamegan.com"
 
 [assets]
-scripts = []
-styles = ["main"]
+scripts = ["main"]
+styles = ["main", "demo"]
 fonts = ["ibm_plex_serif_bold", "inter", "roboto_mono"]
 
 [collections.components]
@@ -31,3 +31,8 @@ collection = "components"
 path = "/patterns/{name}"
 view = "example"
 collection = "patterns"
+
+[[routes]]
+path = "/demos/{name}"
+view = "demo"
+collection = "demos"

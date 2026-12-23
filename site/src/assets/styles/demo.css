@@ -1,0 +1,49 @@
+@import "./fonts.css";
+@import "metro";
+
+.demo-menu {
+	position: absolute;
+	inset-block-start: calc(100% - var(--space-3));
+	inset-inline-end: var(--space-3);
+	z-index: 1;
+}
+
+.list-item:has(.demo-menu) {
+	& .list-action {
+		visibility: visible;
+	}
+
+	& .list-meta {
+		visibility: hidden;
+	}
+}
+
+.now-playing {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-4);
+	inline-size: 18rem;
+	padding-inline: var(--space-6);
+
+	& > .button--bare:last-child {
+		margin-inline-end: calc(-1 * var(--space-3));
+	}
+
+	@container window (width < 720px) {
+		inline-size: auto;
+		padding-block: var(--space-3);
+	}
+}
+
+.now-playing-title {
+	font-size: var(--type-3);
+	font-weight: var(--weight-2);
+	text-decoration: none;
+
+	color: inherit;
+}
+
+.queue {
+	flex: 0 0 18rem;
+}

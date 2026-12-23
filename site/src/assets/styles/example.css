@@ -1,5 +1,4 @@
 .example {
-	container: example / inline-size;
 	display: flex;
 	flex-direction: column;
 	gap: var(--space-4);
@@ -45,8 +44,7 @@
 		overflow-x: auto;
 	}
 
-	&.example-preview--bleed,
-	&.example-preview--window {
+	&.example-preview--bleed {
 		flex-direction: column;
 		flex-wrap: nowrap;
 		align-items: stretch;
@@ -55,17 +53,8 @@
 		overflow: hidden;
 	}
 
-	&.example-preview--window,
 	&:has(> .navigation-tabs) {
 		overflow-x: auto;
-	}
-
-	&.example-preview--window {
-		block-size: 30rem;
-
-		& > .window {
-			block-size: 100%;
-		}
 	}
 
 	&.example-preview--canvas {
@@ -75,15 +64,6 @@
 	&.example-preview--phone {
 		inline-size: 24rem;
 		max-inline-size: 100%;
-
-		&.example-preview--window {
-			block-size: 40rem;
-
-			/* The first copy already has the phone layout here, inside its borders. */
-			@container example (width < 722px) {
-				display: none;
-			}
-		}
 	}
 }
 
@@ -104,19 +84,45 @@
 	}
 }
 
-.example-menu {
-	position: absolute;
-	inset-block-start: calc(100% - var(--space-3));
-	inset-inline-end: var(--space-3);
-	z-index: 1;
-}
+.demo {
+	container: demo / inline-size;
 
-.list-item:has(.example-menu) {
-	& .list-action {
-		visibility: visible;
+	background-color: var(--color-canvas);
+
+	& .frame-title a {
+		text-decoration: none;
+
+		color: inherit;
+
+		&:hover {
+			text-decoration: underline;
+		}
 	}
 
-	& .list-meta {
-		visibility: hidden;
+	& .button-group {
+		@container demo (width < 720px) {
+			display: none;
+		}
+	}
+}
+
+.demo-window {
+	align-self: center;
+	inline-size: 100%;
+	block-size: 30rem;
+
+	border: none;
+
+	&.demo-window--phone {
+		box-sizing: content-box;
+		inline-size: 390px;
+		max-inline-size: 100%;
+		block-size: 720px;
+
+		border-inline: var(--rule-1) solid var(--color-rule-strong);
+	}
+
+	@container demo (width < 720px) {
+		block-size: 40rem;
 	}
 }
